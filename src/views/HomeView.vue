@@ -237,7 +237,7 @@ onBeforeUnmount(() => {
           <a href="https://www.cloudflare.com/" target="_blank" rel="noopener noreferrer" class="editorial-link">
             Cloudflare CDN 加速
           </a>
-          <router-link to="/links" class="editorial-link">
+          <router-link to="/thanks" class="editorial-link">
             所有支持我的朋友们
           </router-link>
         </div>

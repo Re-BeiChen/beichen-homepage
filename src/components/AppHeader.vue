@@ -16,6 +16,7 @@ const navItems = [
   { label: '首页', to: '/' },
   { label: '项目', to: '/projects' },
   { label: '友链', to: '/links' },
+  { label: '致谢', to: '/thanks' },
   { label: '社交', to: '/socials' },
   { label: '打赏', to: '/donate' },
   { label: '博客', href: 'https://blog.beichen.icu/' }
