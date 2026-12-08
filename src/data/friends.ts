@@ -17,6 +17,7 @@ export const friendLinks: FriendLink[] = [
   { name: '梦屿 - Moeuu', avatar: 'https://blog.moeuu.cn/upload/%E6%A2%A6%E5%B1%BF.png', description: '这个人没有填简介啊~~~', url: 'https://moeuu.cn/' },
   { name: 'ZHYxulei', avatar: 'https://q1.qlogo.cn/g?b=qq&nk=2742291286&s=100', description: '只有当不幸真的到来时，我们才会怀念和渴望那些逝去的美好时光', url: 'https://zhyxulei.top/' },
   { name: 'Suancs attic', avatar: 'http://pic.ancs.top/uploads/2023/11/19/6559f70c0c560.jpg', description: '我们的征途是星辰大海', url: 'https://blog.ancs.top' },
-  { name: 'Binbim-Dev', avatar: 'https://q1.qlogo.cn/g?b=qq&nk=1721822150&s=640', description: '全栈开发-职高生 🚀', url: 'https://home.binbim.top' },
-  { name: "Murasame's Blog", avatar: 'https://blog.shirayukinoa.top/_astro/Murasame.0zIy958b_ZajvDy.webp', description: '我已经下了决心，要与深爱的少女一起在这片土地生活下去。我对此无比自豪。', url: 'https://blog.shirayukinoa.top/' }
+  { name: 'Binbim-Dev', avatar: 'https://q1.qlogo.cn/g?b=qq&nk=1721822150&s=640', description: 'AI 全栈开发工程师 & 提示词工程师', url: 'https://hi.binbim.top' },
+  { name: "Murasame's Blog", avatar: 'https://blog.shirayukinoa.top/_astro/Murasame.0zIy958b_ZajvDy.webp', description: '我已经下了决心，要与深爱的少女一起在这片土地生活下去。我对此无比自豪。', url: 'https://blog.shirayukinoa.top/' },
+  { name: "lanying's blog", avatar: 'https://blog.yufurry.cn/images/favicon.png', description: 'Awoo~', url: 'https://blog.yufurry.cn/' }
 ]

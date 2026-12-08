@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<tt xmlns="http://www.w3.org/ns/ttml" xmlns:ttm="http://www.w3.org/ns/ttml#metadata" xmlns:itunes="http://music.apple.com/lyric-ttml-internal" xmlns:tts="http://www.w3.org/ns/ttml#styling" xmlns:amll="http://www.example.com/ns/amll">
+  <body>
+    <div>
+          <p begin="00:19.020" end="00:22.230">
+      <span begin="00:19.020" end="00:22.230">祝你生日快乐</span>
+    </p>
+          <p begin="00:22.230" end="00:25.530">
+      <span begin="00:22.230" end="00:25.530">祝你生日快乐</span>
+    </p>
+          <p begin="00:25.530" end="00:32.070">
+      <span begin="00:25.530" end="00:32.070">祝你生日快乐</span>
+    </p>
+          <p begin="00:32.070" end="00:35.310">
+      <span begin="00:32.070" end="00:35.310">祝你生日快乐</span>
+    </p>
+          <p begin="00:35.310" end="00:41.820">
+      <span begin="00:35.310" end="00:41.820">祝你生日快乐</span>
+    </p>
+          <p begin="00:41.820" end="00:48.420">
+      <span begin="00:41.820" end="00:48.420">祝你生日快乐</span>
+    </p>
+          <p begin="00:48.420" end="00:51.720">
+      <span begin="00:48.420" end="00:51.720">祝你生日快乐</span>
+    </p>
+          <p begin="00:51.720" end="00:55.720">
+      <span begin="00:51.720" end="00:55.720">祝你生日快乐</span>
+    </p>
+          <p begin="00:55.720" end="00:59.720">
+      <span begin="00:55.720" end="00:59.720">企划：李佳琦Kerr</span>
+    </p>
+          <p begin="00:59.720" end="01:07.720">
+      <span begin="00:59.720" end="01:07.720">监制： Daxton煜辰/李佳琦Kerr</span>
+    </p>
+    </div>
+  </body>
+</tt>

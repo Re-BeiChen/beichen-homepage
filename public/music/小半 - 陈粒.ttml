@@ -1,0 +1,253 @@
+<?xml version="1.0" encoding="utf-8"?>
+<tt xmlns="http://www.w3.org/ns/ttml" xmlns:ttm="http://www.w3.org/ns/ttml#metadata" xmlns:itunes="http://music.apple.com/lyric-ttml-internal" xmlns:tts="http://www.w3.org/ns/ttml#styling" xmlns:amll="http://www.example.com/ns/amll">
+  <body>
+    <div>
+          <p begin="00:00.000" end="00:00.080">
+      <span begin="00:00.000" end="00:00.011">小</span><span begin="00:00.011" end="00:00.022">半</span><span begin="00:00.022" end="00:00.033"> </span><span begin="00:00.033" end="00:00.044">-</span><span begin="00:00.044" end="00:00.055"> </span><span begin="00:00.055" end="00:00.066">陈</span><span begin="00:00.066" end="00:00.077">粒</span>
+    </p>
+          <p begin="00:00.080" end="00:00.160">
+      <span begin="00:00.080" end="00:00.096">词</span><span begin="00:00.096" end="00:00.112">：</span><span begin="00:00.112" end="00:00.128">涂</span><span begin="00:00.128" end="00:00.144">玲</span><span begin="00:00.144" end="00:00.160">子</span>
+    </p>
+          <p begin="00:00.160" end="00:00.240">
+      <span begin="00:00.160" end="00:00.180">曲</span><span begin="00:00.180" end="00:00.200">：</span><span begin="00:00.200" end="00:00.220">陈</span><span begin="00:00.220" end="00:00.240">粒</span>
+    </p>
+          <p begin="00:00.240" end="00:00.320">
+      <span begin="00:00.240" end="00:00.244">编</span><span begin="00:00.244" end="00:00.248">曲</span><span begin="00:00.248" end="00:00.252">：</span><span begin="00:00.252" end="00:00.256">陈</span><span begin="00:00.256" end="00:00.260">粒</span><span begin="00:00.260" end="00:00.264">/</span><span begin="00:00.264" end="00:00.268">荒</span><span begin="00:00.268" end="00:00.272">井</span><span begin="00:00.272" end="00:00.276">十</span><span begin="00:00.276" end="00:00.280">一</span><span begin="00:00.280" end="00:00.284">/</span><span begin="00:00.284" end="00:00.288">朱</span><span begin="00:00.288" end="00:00.292">家</span><span begin="00:00.292" end="00:00.296">明</span><span begin="00:00.296" end="00:00.300">/</span><span begin="00:00.300" end="00:00.304">宁</span><span begin="00:00.304" end="00:00.308">子</span><span begin="00:00.308" end="00:00.312">达</span>
+    </p>
+          <p begin="00:00.331" end="00:02.397">
+      <span begin="00:00.331" end="00:00.622">不</span><span begin="00:00.622" end="00:00.966">敢</span><span begin="00:00.966" end="00:01.392">回</span><span begin="00:01.392" end="00:02.398">看</span>
+    </p>
+          <p begin="00:02.398" end="00:06.757">
+      <span begin="00:02.398" end="00:02.758">左</span><span begin="00:02.758" end="00:02.933">顾</span><span begin="00:02.933" end="00:03.109">右</span><span begin="00:03.109" end="00:03.317">盼</span><span begin="00:03.317" end="00:03.533">不</span><span begin="00:03.533" end="00:03.854">自</span><span begin="00:03.854" end="00:04.232">然</span><span begin="00:04.232" end="00:04.578">的</span><span begin="00:04.578" end="00:04.927">暗</span><span begin="00:04.927" end="00:05.285">自</span><span begin="00:05.285" end="00:05.727">喜</span><span begin="00:05.727" end="00:06.758">欢</span>
+    </p>
+          <p begin="00:06.758" end="00:11.087">
+      <span begin="00:06.758" end="00:07.069">偷</span><span begin="00:07.069" end="00:07.258">偷</span><span begin="00:07.258" end="00:07.437">搭</span><span begin="00:07.437" end="00:07.630">讪</span><span begin="00:07.630" end="00:07.839">总</span><span begin="00:07.839" end="00:08.149">没</span><span begin="00:08.149" end="00:08.501">完</span><span begin="00:08.501" end="00:08.909">地</span><span begin="00:08.909" end="00:09.285">坐</span><span begin="00:09.285" end="00:09.656">立</span><span begin="00:09.656" end="00:10.037">难</span><span begin="00:10.037" end="00:11.087">安</span>
+    </p>
+          <p begin="00:11.087" end="00:12.891">
+      <span begin="00:11.087" end="00:11.413">试</span><span begin="00:11.413" end="00:11.774">探</span><span begin="00:11.774" end="00:12.133">说</span><span begin="00:12.133" end="00:12.525">晚</span><span begin="00:12.525" end="00:12.891">安</span>
+    </p>
+          <p begin="00:12.891" end="00:17.686">
+      <span begin="00:12.891" end="00:13.253">多</span><span begin="00:13.253" end="00:13.925">空</span><span begin="00:13.925" end="00:14.253">泛</span><span begin="00:14.253" end="00:15.045">又</span><span begin="00:15.045" end="00:15.382">心</span><span begin="00:15.382" end="00:16.366">酸</span>
+    </p>
+          <p begin="00:17.686" end="00:19.925">
+      <span begin="00:17.686" end="00:18.005">低</span><span begin="00:18.005" end="00:18.350">头</span><span begin="00:18.350" end="00:18.749">呢</span><span begin="00:18.749" end="00:19.925">喃</span>
+    </p>
+          <p begin="00:19.925" end="00:24.232">
+      <span begin="00:19.925" end="00:20.245">对</span><span begin="00:20.245" end="00:20.413">你</span><span begin="00:20.413" end="00:20.614">的</span><span begin="00:20.614" end="00:20.789">偏</span><span begin="00:20.789" end="00:21.021">爱</span><span begin="00:21.021" end="00:21.334">太</span><span begin="00:21.334" end="00:21.689">过</span><span begin="00:21.689" end="00:22.071">于</span><span begin="00:22.071" end="00:22.422">明</span><span begin="00:22.422" end="00:22.751">目</span><span begin="00:22.751" end="00:23.186">张</span><span begin="00:23.186" end="00:24.232">胆</span>
+    </p>
+          <p begin="00:24.232" end="00:28.581">
+      <span begin="00:24.232" end="00:24.509">在</span><span begin="00:24.509" end="00:24.725">原</span><span begin="00:24.725" end="00:24.865">地</span><span begin="00:24.865" end="00:25.069">打</span><span begin="00:25.069" end="00:25.365">转</span><span begin="00:25.365" end="00:25.670">的</span><span begin="00:25.670" end="00:26.016">小</span><span begin="00:26.016" end="00:26.391">丑</span><span begin="00:26.391" end="00:26.734">伤</span><span begin="00:26.734" end="00:27.086">心</span><span begin="00:27.086" end="00:27.510">不</span><span begin="00:27.510" end="00:28.581">断</span>
+    </p>
+          <p begin="00:28.581" end="00:30.318">
+      <span begin="00:28.581" end="00:28.888">空</span><span begin="00:28.888" end="00:29.237">空</span><span begin="00:29.237" end="00:29.624">留</span><span begin="00:29.624" end="00:29.982">遗</span><span begin="00:29.982" end="00:30.318">憾</span>
+    </p>
+          <p begin="00:30.318" end="00:34.554">
+      <span begin="00:30.318" end="00:30.705">多</span><span begin="00:30.705" end="00:31.398">难</span><span begin="00:31.398" end="00:31.726">堪</span><span begin="00:31.726" end="00:32.561">又</span><span begin="00:32.561" end="00:32.878">为</span><span begin="00:32.878" end="00:33.942">难</span>
+    </p>
+          <p begin="00:34.554" end="00:37.916">
+      <span begin="00:34.554" end="00:34.957">释</span><span begin="00:34.957" end="00:35.878">然</span><span begin="00:35.878" end="00:35.878"> </span><span begin="00:35.878" end="00:36.199">慵</span><span begin="00:36.199" end="00:36.928">懒</span><span begin="00:36.928" end="00:36.928"> </span><span begin="00:36.928" end="00:37.234">尽</span><span begin="00:37.234" end="00:37.916">欢</span>
+    </p>
+          <p begin="00:37.916" end="00:43.305">
+      <span begin="00:37.916" end="00:38.241">时</span><span begin="00:38.241" end="00:39.073">间</span><span begin="00:39.073" end="00:39.431">风</span><span begin="00:39.431" end="00:39.793">干</span><span begin="00:39.793" end="00:40.137">后</span><span begin="00:40.137" end="00:40.509">你</span><span begin="00:40.509" end="00:40.857">与</span><span begin="00:40.857" end="00:41.137">我</span><span begin="00:41.137" end="00:41.386">再</span><span begin="00:41.386" end="00:41.713">无</span><span begin="00:41.713" end="00:42.905">关</span>
+    </p>
+          <p begin="00:43.305" end="00:45.825">
+      <span begin="00:43.305" end="00:43.681">没</span><span begin="00:43.681" end="00:44.169">答</span><span begin="00:44.169" end="00:44.541">案</span><span begin="00:44.541" end="00:44.541"> </span><span begin="00:44.541" end="00:44.888">怎</span><span begin="00:44.888" end="00:45.281">么</span><span begin="00:45.281" end="00:45.825">办</span>
+    </p>
+          <p begin="00:45.825" end="00:51.529">
+      <span begin="00:45.825" end="00:46.025">看</span><span begin="00:46.025" end="00:46.329">不</span><span begin="00:46.329" end="00:46.792">惯</span><span begin="00:46.792" end="00:47.353">自</span><span begin="00:47.353" end="00:47.726">我</span><span begin="00:47.726" end="00:48.449">欺</span><span begin="00:48.449" end="00:50.561">瞒</span>
+    </p>
+          <p begin="00:51.529" end="00:54.729">
+      <span begin="00:51.529" end="00:51.841">纵</span><span begin="00:51.841" end="00:52.169">容</span><span begin="00:52.169" end="00:52.513">着</span><span begin="00:52.513" end="00:52.513"> </span><span begin="00:52.513" end="00:52.866">喜</span><span begin="00:52.866" end="00:53.229">欢</span><span begin="00:53.229" end="00:53.589">的</span><span begin="00:53.589" end="00:53.589"> </span><span begin="00:53.589" end="00:53.907">讨</span><span begin="00:53.907" end="00:54.277">厌</span><span begin="00:54.277" end="00:54.729">的</span>
+    </p>
+          <p begin="00:54.729" end="00:56.885">
+      <span begin="00:54.729" end="00:55.038">宠</span><span begin="00:55.038" end="00:55.369">溺</span><span begin="00:55.369" end="00:55.756">的</span><span begin="00:55.756" end="00:55.756"> </span><span begin="00:55.756" end="00:56.122">厌</span><span begin="00:56.122" end="00:56.481">倦</span><span begin="00:56.481" end="00:56.885">的</span>
+    </p>
+          <p begin="00:56.885" end="01:00.202">
+      <span begin="00:56.885" end="00:57.217">一</span><span begin="00:57.217" end="00:57.569">个</span><span begin="00:57.569" end="00:57.941">个</span><span begin="00:57.941" end="00:58.298">慢</span><span begin="00:58.298" end="00:58.693">慢</span><span begin="00:58.693" end="00:59.100">黯</span><span begin="00:59.100" end="00:59.804">淡</span>
+    </p>
+          <p begin="01:00.202" end="01:03.458">
+      <span begin="01:00.202" end="01:00.512">纵</span><span begin="01:00.512" end="01:00.857">容</span><span begin="01:00.857" end="01:01.275">着</span><span begin="01:01.275" end="01:01.275"> </span><span begin="01:01.275" end="01:01.633">任</span><span begin="01:01.633" end="01:01.993">性</span><span begin="01:01.993" end="01:02.382">的</span><span begin="01:02.382" end="01:02.382"> </span><span begin="01:02.382" end="01:02.731">随</span><span begin="01:02.731" end="01:03.041">意</span><span begin="01:03.041" end="01:03.458">的</span>
+    </p>
+          <p begin="01:03.458" end="01:05.593">
+      <span begin="01:03.458" end="01:03.778">放</span><span begin="01:03.778" end="01:04.138">肆</span><span begin="01:04.138" end="01:04.529">的</span><span begin="01:04.529" end="01:04.529"> </span><span begin="01:04.529" end="01:04.886">轻</span><span begin="01:04.886" end="01:05.225">易</span><span begin="01:05.225" end="01:05.593">的</span>
+    </p>
+          <p begin="01:05.593" end="01:08.962">
+      <span begin="01:05.593" end="01:05.971">将</span><span begin="01:05.971" end="01:06.329">所</span><span begin="01:06.329" end="01:06.675">有</span><span begin="01:06.675" end="01:07.042">欢</span><span begin="01:07.042" end="01:07.396">脱</span><span begin="01:07.396" end="01:07.777">倾</span><span begin="01:07.777" end="01:08.520">翻</span>
+    </p>
+          <p begin="01:08.962" end="01:12.152">
+      <span begin="01:08.962" end="01:09.257">不</span><span begin="01:09.257" end="01:09.592">应</span><span begin="01:09.592" end="01:09.948">该</span><span begin="01:09.948" end="01:09.948"> </span><span begin="01:09.948" end="01:10.315">太</span><span begin="01:10.315" end="01:10.678">心</span><span begin="01:10.678" end="01:11.057">软</span><span begin="01:11.057" end="01:11.057"> </span><span begin="01:11.057" end="01:11.409">不</span><span begin="01:11.409" end="01:11.769">大</span><span begin="01:11.769" end="01:12.152">胆</span>
+    </p>
+          <p begin="01:12.152" end="01:14.330">
+      <span begin="01:12.152" end="01:12.514">太</span><span begin="01:12.514" end="01:12.867">死</span><span begin="01:12.867" end="01:13.240">板</span><span begin="01:13.240" end="01:13.240"> </span><span begin="01:13.240" end="01:13.585">不</span><span begin="01:13.585" end="01:13.938">果</span><span begin="01:13.938" end="01:14.330">断</span>
+    </p>
+          <p begin="01:14.330" end="01:17.642">
+      <span begin="01:14.330" end="01:14.697">玩</span><span begin="01:14.697" end="01:15.035">弄</span><span begin="01:15.035" end="01:15.394">着</span><span begin="01:15.394" end="01:15.761">肆</span><span begin="01:15.761" end="01:16.133">无</span><span begin="01:16.133" end="01:16.523">忌</span><span begin="01:16.523" end="01:17.289">惮</span>
+    </p>
+          <p begin="01:17.642" end="01:20.889">
+      <span begin="01:17.642" end="01:17.971">不</span><span begin="01:17.971" end="01:18.331">应</span><span begin="01:18.331" end="01:18.739">该</span><span begin="01:18.739" end="01:18.739"> </span><span begin="01:18.739" end="01:19.072">舍</span><span begin="01:19.072" end="01:19.450">弃</span><span begin="01:19.450" end="01:19.834">了</span><span begin="01:19.834" end="01:19.834"> </span><span begin="01:19.834" end="01:20.171">死</span><span begin="01:20.171" end="01:20.521">心</span><span begin="01:20.521" end="01:20.889">了</span>
+    </p>
+          <p begin="01:20.889" end="01:23.021">
+      <span begin="01:20.889" end="01:21.240">放</span><span begin="01:21.240" end="01:21.585">手</span><span begin="01:21.585" end="01:21.938">了</span><span begin="01:21.938" end="01:21.938"> </span><span begin="01:21.938" end="01:22.289">断</span><span begin="01:22.289" end="01:22.644">念</span><span begin="01:22.644" end="01:23.021">了</span>
+    </p>
+          <p begin="01:23.021" end="01:26.661">
+      <span begin="01:23.021" end="01:23.368">无</span><span begin="01:23.368" end="01:23.745">可</span><span begin="01:23.745" end="01:24.100">奈</span><span begin="01:24.100" end="01:24.459">何</span><span begin="01:24.459" end="01:24.808">不</span><span begin="01:24.808" end="01:25.189">耐</span><span begin="01:25.189" end="01:26.006">烦</span>
+    </p>
+          <p begin="01:26.661" end="01:32.182">
+      <span begin="01:26.661" end="01:27.557">不</span><span begin="01:27.557" end="01:29.457">算</span>
+    </p>
+          <p begin="01:32.182" end="01:34.053">
+      <span begin="01:32.182" end="01:32.354">灯</span><span begin="01:32.354" end="01:32.646">火</span><span begin="01:32.646" end="01:32.993">阑</span><span begin="01:32.993" end="01:34.053">珊</span>
+    </p>
+          <p begin="01:34.053" end="01:38.338">
+      <span begin="01:34.053" end="01:34.369">我</span><span begin="01:34.369" end="01:34.545">的</span><span begin="01:34.545" end="01:34.748">心</span><span begin="01:34.748" end="01:34.930">借</span><span begin="01:34.930" end="01:35.169">了</span><span begin="01:35.169" end="01:35.449">你</span><span begin="01:35.449" end="01:35.806">的</span><span begin="01:35.806" end="01:36.170">光</span><span begin="01:36.170" end="01:36.524">是</span><span begin="01:36.524" end="01:36.880">明</span><span begin="01:36.880" end="01:37.232">是</span><span begin="01:37.232" end="01:37.864">暗</span>
+    </p>
+          <p begin="01:38.338" end="01:42.665">
+      <span begin="01:38.338" end="01:38.714">笑</span><span begin="01:38.714" end="01:38.897">自</span><span begin="01:38.897" end="01:39.071">己</span><span begin="01:39.071" end="01:39.268">情</span><span begin="01:39.268" end="01:39.497">绪</span><span begin="01:39.497" end="01:39.790">太</span><span begin="01:39.790" end="01:40.132">泛</span><span begin="01:40.132" end="01:40.497">滥</span><span begin="01:40.497" end="01:40.841">形</span><span begin="01:40.841" end="01:41.209">只</span><span begin="01:41.209" end="01:41.635">影</span><span begin="01:41.635" end="01:42.665">单</span>
+    </p>
+          <p begin="01:42.665" end="01:44.529">
+      <span begin="01:42.665" end="01:43.027">自</span><span begin="01:43.027" end="01:43.401">嘲</span><span begin="01:43.401" end="01:43.761">成</span><span begin="01:43.761" end="01:44.134">习</span><span begin="01:44.134" end="01:44.529">惯</span>
+    </p>
+          <p begin="01:44.529" end="01:49.297">
+      <span begin="01:44.529" end="01:44.905">多</span><span begin="01:44.905" end="01:45.602">敏</span><span begin="01:45.602" end="01:45.913">感</span><span begin="01:45.913" end="01:46.725">又</span><span begin="01:46.725" end="01:47.027">难</span><span begin="01:47.027" end="01:48.119">缠</span>
+    </p>
+          <p begin="01:49.297" end="01:51.416">
+      <span begin="01:49.297" end="01:49.630">低</span><span begin="01:49.630" end="01:49.961">头</span><span begin="01:49.961" end="01:50.367">呢</span><span begin="01:50.367" end="01:51.416">喃</span>
+    </p>
+          <p begin="01:51.416" end="01:55.777">
+      <span begin="01:51.416" end="01:51.723">对</span><span begin="01:51.723" end="01:51.914">你</span><span begin="01:51.914" end="01:52.097">的</span><span begin="01:52.097" end="01:52.292">偏</span><span begin="01:52.292" end="01:52.558">爱</span><span begin="01:52.558" end="01:52.886">太</span><span begin="01:52.886" end="01:53.227">过</span><span begin="01:53.227" end="01:53.597">于</span><span begin="01:53.597" end="01:53.961">明</span><span begin="01:53.961" end="01:54.313">目</span><span begin="01:54.313" end="01:54.729">张</span><span begin="01:54.729" end="01:55.777">胆</span>
+    </p>
+          <p begin="01:55.777" end="02:00.123">
+      <span begin="01:55.777" end="01:56.116">在</span><span begin="01:56.116" end="01:56.304">原</span><span begin="01:56.304" end="01:56.473">地</span><span begin="01:56.473" end="01:56.659">打</span><span begin="01:56.659" end="01:56.930">转</span><span begin="01:56.930" end="01:57.226">的</span><span begin="01:57.226" end="01:57.563">小</span><span begin="01:57.563" end="01:57.908">丑</span><span begin="01:57.908" end="01:58.281">伤</span><span begin="01:58.281" end="01:58.658">心</span><span begin="01:58.658" end="01:59.101">不</span><span begin="01:59.101" end="02:00.123">断</span>
+    </p>
+          <p begin="02:00.123" end="02:01.971">
+      <span begin="02:00.123" end="02:00.466">空</span><span begin="02:00.466" end="02:00.825">空</span><span begin="02:00.825" end="02:01.200">留</span><span begin="02:01.200" end="02:01.577">遗</span><span begin="02:01.577" end="02:01.971">憾</span>
+    </p>
+          <p begin="02:01.971" end="02:06.305">
+      <span begin="02:01.971" end="02:02.346">多</span><span begin="02:02.346" end="02:03.039">难</span><span begin="02:03.039" end="02:03.365">堪</span><span begin="02:03.365" end="02:04.153">又</span><span begin="02:04.153" end="02:04.434">为</span><span begin="02:04.434" end="02:05.466">难</span>
+    </p>
+          <p begin="02:06.305" end="02:09.595">
+      <span begin="02:06.305" end="02:06.617">释</span><span begin="02:06.617" end="02:07.450">然</span><span begin="02:07.450" end="02:07.450"> </span><span begin="02:07.450" end="02:07.758">慵</span><span begin="02:07.758" end="02:08.497">懒</span><span begin="02:08.497" end="02:08.497"> </span><span begin="02:08.497" end="02:08.794">尽</span><span begin="02:08.794" end="02:09.595">欢</span>
+    </p>
+          <p begin="02:09.595" end="02:15.073">
+      <span begin="02:09.595" end="02:09.945">时</span><span begin="02:09.945" end="02:10.689">间</span><span begin="02:10.689" end="02:11.042">风</span><span begin="02:11.042" end="02:11.392">干</span><span begin="02:11.392" end="02:11.701">后</span><span begin="02:11.701" end="02:11.923">你</span><span begin="02:11.923" end="02:12.193">与</span><span begin="02:12.193" end="02:12.537">我</span><span begin="02:12.537" end="02:12.875">再</span><span begin="02:12.875" end="02:13.250">无</span><span begin="02:13.250" end="02:14.241">关</span>
+    </p>
+          <p begin="02:15.073" end="02:17.451">
+      <span begin="02:15.073" end="02:15.297">没</span><span begin="02:15.297" end="02:15.730">答</span><span begin="02:15.730" end="02:16.187">案</span><span begin="02:16.187" end="02:16.187"> </span><span begin="02:16.187" end="02:16.534">怎</span><span begin="02:16.534" end="02:16.857">么</span><span begin="02:16.857" end="02:17.451">办</span>
+    </p>
+          <p begin="02:17.451" end="02:23.179">
+      <span begin="02:17.451" end="02:17.680">看</span><span begin="02:17.680" end="02:17.994">不</span><span begin="02:17.994" end="02:18.702">惯</span><span begin="02:18.702" end="02:19.065">自</span><span begin="02:19.065" end="02:19.434">我</span><span begin="02:19.434" end="02:20.129">欺</span><span begin="02:20.129" end="02:22.169">瞒</span>
+    </p>
+          <p begin="02:23.179" end="02:26.337">
+      <span begin="02:23.179" end="02:23.458">纵</span><span begin="02:23.458" end="02:23.793">容</span><span begin="02:23.793" end="02:24.129">着</span><span begin="02:24.129" end="02:24.129"> </span><span begin="02:24.129" end="02:24.472">喜</span><span begin="02:24.472" end="02:24.857">欢</span><span begin="02:24.857" end="02:25.252">的</span><span begin="02:25.252" end="02:25.252"> </span><span begin="02:25.252" end="02:25.569">讨</span><span begin="02:25.569" end="02:25.929">厌</span><span begin="02:25.929" end="02:26.337">的</span>
+    </p>
+          <p begin="02:26.337" end="02:28.612">
+      <span begin="02:26.337" end="02:26.677">宠</span><span begin="02:26.677" end="02:27.033">溺</span><span begin="02:27.033" end="02:27.388">的</span><span begin="02:27.388" end="02:27.388"> </span><span begin="02:27.388" end="02:27.739">厌</span><span begin="02:27.739" end="02:28.141">倦</span><span begin="02:28.141" end="02:28.612">的</span>
+    </p>
+          <p begin="02:28.612" end="02:31.897">
+      <span begin="02:28.612" end="02:28.931">一</span><span begin="02:28.931" end="02:29.273">个</span><span begin="02:29.273" end="02:29.585">个</span><span begin="02:29.585" end="02:29.961">慢</span><span begin="02:29.961" end="02:30.305">慢</span><span begin="02:30.305" end="02:30.681">黯</span><span begin="02:30.681" end="02:31.427">淡</span>
+    </p>
+          <p begin="02:31.897" end="02:35.032">
+      <span begin="02:31.897" end="02:32.177">纵</span><span begin="02:32.177" end="02:32.502">容</span><span begin="02:32.502" end="02:32.873">着</span><span begin="02:32.873" end="02:32.873"> </span><span begin="02:32.873" end="02:33.220">任</span><span begin="02:33.220" end="02:33.579">性</span><span begin="02:33.579" end="02:33.961">的</span><span begin="02:33.961" end="02:33.961"> </span><span begin="02:33.961" end="02:34.300">随</span><span begin="02:34.300" end="02:34.649">意</span><span begin="02:34.649" end="02:35.032">的</span>
+    </p>
+          <p begin="02:35.032" end="02:37.241">
+      <span begin="02:35.032" end="02:35.393">放</span><span begin="02:35.393" end="02:35.766">肆</span><span begin="02:35.766" end="02:36.144">的</span><span begin="02:36.144" end="02:36.144"> </span><span begin="02:36.144" end="02:36.500">轻</span><span begin="02:36.500" end="02:36.875">易</span><span begin="02:36.875" end="02:37.241">的</span>
+    </p>
+          <p begin="02:37.241" end="02:40.580">
+      <span begin="02:37.241" end="02:37.601">将</span><span begin="02:37.601" end="02:37.993">所</span><span begin="02:37.993" end="02:38.345">有</span><span begin="02:38.345" end="02:38.699">欢</span><span begin="02:38.699" end="02:39.033">脱</span><span begin="02:39.033" end="02:39.387">倾</span><span begin="02:39.387" end="02:40.220">翻</span>
+    </p>
+          <p begin="02:40.580" end="02:43.747">
+      <span begin="02:40.580" end="02:40.925">不</span><span begin="02:40.925" end="02:41.257">应</span><span begin="02:41.257" end="02:41.613">该</span><span begin="02:41.613" end="02:41.613"> </span><span begin="02:41.613" end="02:42.011">太</span><span begin="02:42.011" end="02:42.328">心</span><span begin="02:42.328" end="02:42.666">软</span><span begin="02:42.666" end="02:42.666"> </span><span begin="02:42.666" end="02:43.020">不</span><span begin="02:43.020" end="02:43.390">大</span><span begin="02:43.390" end="02:43.747">胆</span>
+    </p>
+          <p begin="02:43.747" end="02:46.017">
+      <span begin="02:43.747" end="02:44.075">太</span><span begin="02:44.075" end="02:44.452">死</span><span begin="02:44.452" end="02:44.881">板</span><span begin="02:44.881" end="02:44.881"> </span><span begin="02:44.881" end="02:45.225">不</span><span begin="02:45.225" end="02:45.586">果</span><span begin="02:45.586" end="02:46.017">断</span>
+    </p>
+          <p begin="02:46.017" end="02:49.257">
+      <span begin="02:46.017" end="02:46.321">玩</span><span begin="02:46.321" end="02:46.640">弄</span><span begin="02:46.640" end="02:47.014">着</span><span begin="02:47.014" end="02:47.362">肆</span><span begin="02:47.362" end="02:47.737">无</span><span begin="02:47.737" end="02:48.126">忌</span><span begin="02:48.126" end="02:48.866">惮</span>
+    </p>
+          <p begin="02:49.257" end="02:52.515">
+      <span begin="02:49.257" end="02:49.608">不</span><span begin="02:49.608" end="02:49.968">应</span><span begin="02:49.968" end="02:50.330">该</span><span begin="02:50.330" end="02:50.330"> </span><span begin="02:50.330" end="02:50.664">舍</span><span begin="02:50.664" end="02:51.026">弃</span><span begin="02:51.026" end="02:51.402">了</span><span begin="02:51.402" end="02:51.402"> </span><span begin="02:51.402" end="02:51.765">死</span><span begin="02:51.765" end="02:52.112">心</span><span begin="02:52.112" end="02:52.515">了</span>
+    </p>
+          <p begin="02:52.515" end="02:54.680">
+      <span begin="02:52.515" end="02:52.842">放</span><span begin="02:52.842" end="02:53.205">手</span><span begin="02:53.205" end="02:53.552">了</span><span begin="02:53.552" end="02:53.552"> </span><span begin="02:53.552" end="02:53.912">断</span><span begin="02:53.912" end="02:54.281">念</span><span begin="02:54.281" end="02:54.680">了</span>
+    </p>
+          <p begin="02:54.680" end="03:15.661">
+      <span begin="02:54.680" end="02:54.991">无</span><span begin="02:54.991" end="02:55.377">可</span><span begin="02:55.377" end="02:55.713">奈</span><span begin="02:55.713" end="02:56.098">何</span><span begin="02:56.098" end="02:56.453">不</span><span begin="02:56.453" end="02:56.813">耐</span><span begin="02:56.813" end="02:57.634">烦</span>
+    </p>
+          <p begin="03:15.661" end="03:18.678">
+      <span begin="03:15.661" end="03:15.893">任</span><span begin="03:15.893" end="03:16.205">由</span><span begin="03:16.205" end="03:16.564">着</span><span begin="03:16.564" end="03:16.564"> </span><span begin="03:16.564" end="03:16.890">你</span><span begin="03:16.890" end="03:17.221">躲</span><span begin="03:17.221" end="03:17.597">闪</span><span begin="03:17.597" end="03:17.597"> </span><span begin="03:17.597" end="03:17.951">我</span><span begin="03:17.951" end="03:18.317">追</span><span begin="03:18.317" end="03:18.678">赶</span>
+    </p>
+          <p begin="03:18.678" end="03:20.893">
+      <span begin="03:18.678" end="03:19.037">你</span><span begin="03:19.037" end="03:19.404">走</span><span begin="03:19.404" end="03:19.798">散</span><span begin="03:19.798" end="03:19.798"> </span><span begin="03:19.798" end="03:20.164">我</span><span begin="03:20.164" end="03:20.509">呼</span><span begin="03:20.509" end="03:20.893">喊</span>
+    </p>
+          <p begin="03:20.893" end="03:24.193">
+      <span begin="03:20.893" end="03:21.247">是</span><span begin="03:21.247" end="03:21.574">谁</span><span begin="03:21.574" end="03:21.972">在</span><span begin="03:21.972" end="03:22.330">泛</span><span begin="03:22.330" end="03:22.669">泛</span><span begin="03:22.669" end="03:23.053">而</span><span begin="03:23.053" end="03:23.757">谈</span>
+    </p>
+          <p begin="03:24.193" end="03:27.426">
+      <span begin="03:24.193" end="03:24.544">任</span><span begin="03:24.544" end="03:24.869">由</span><span begin="03:24.869" end="03:25.286">着</span><span begin="03:25.286" end="03:25.286"> </span><span begin="03:25.286" end="03:25.598">你</span><span begin="03:25.598" end="03:25.933">来</span><span begin="03:25.933" end="03:26.315">了</span><span begin="03:26.315" end="03:26.315"> </span><span begin="03:26.315" end="03:26.671">你</span><span begin="03:26.671" end="03:27.050">笑</span><span begin="03:27.050" end="03:27.426">了</span>
+    </p>
+          <p begin="03:27.426" end="03:29.600">
+      <span begin="03:27.426" end="03:27.781">你</span><span begin="03:27.781" end="03:28.145">走</span><span begin="03:28.145" end="03:28.477">了</span><span begin="03:28.477" end="03:28.477"> </span><span begin="03:28.477" end="03:28.837">不</span><span begin="03:28.837" end="03:29.189">看</span><span begin="03:29.189" end="03:29.600">我</span>
+    </p>
+          <p begin="03:29.600" end="03:33.021">
+      <span begin="03:29.600" end="03:29.905">与</span><span begin="03:29.905" end="03:30.285">理</span><span begin="03:30.285" end="03:30.672">所</span><span begin="03:30.672" end="03:31.037">当</span><span begin="03:31.037" end="03:31.393">然</span><span begin="03:31.393" end="03:31.800">分</span><span begin="03:31.800" end="03:32.692">摊</span>
+    </p>
+          <p begin="03:33.021" end="03:36.101">
+      <span begin="03:33.021" end="03:33.317">不</span><span begin="03:33.317" end="03:33.645">明</span><span begin="03:33.645" end="03:33.983">白</span><span begin="03:33.983" end="03:33.983"> </span><span begin="03:33.983" end="03:34.296">残</span><span begin="03:34.296" end="03:34.661">存</span><span begin="03:34.661" end="03:35.003">的</span><span begin="03:35.003" end="03:35.003"> </span><span begin="03:35.003" end="03:35.358">没</span><span begin="03:35.358" end="03:35.725">用</span><span begin="03:35.725" end="03:36.101">的</span>
+    </p>
+          <p begin="03:36.101" end="03:38.319">
+      <span begin="03:36.101" end="03:36.472">多</span><span begin="03:36.472" end="03:36.828">余</span><span begin="03:36.828" end="03:37.215">的</span><span begin="03:37.215" end="03:37.215"> </span><span begin="03:37.215" end="03:37.541">不</span><span begin="03:37.541" end="03:37.877">必</span><span begin="03:37.877" end="03:38.319">的</span>
+    </p>
+          <p begin="03:38.319" end="03:41.646">
+      <span begin="03:38.319" end="03:38.673">破</span><span begin="03:38.673" end="03:39.048">烂</span><span begin="03:39.048" end="03:39.408">也</span><span begin="03:39.408" end="03:39.753">在</span><span begin="03:39.753" end="03:40.129">手</span><span begin="03:40.129" end="03:40.493">紧</span><span begin="03:40.493" end="03:41.318">攥</span>
+    </p>
+          <p begin="03:41.646" end="03:44.853">
+      <span begin="03:41.646" end="03:41.949">不</span><span begin="03:41.949" end="03:42.318">明</span><span begin="03:42.318" end="03:42.725">白</span><span begin="03:42.725" end="03:42.725"> </span><span begin="03:42.725" end="03:43.029">谁</span><span begin="03:43.029" end="03:43.397">赧</span><span begin="03:43.397" end="03:43.789">然</span><span begin="03:43.789" end="03:43.789"> </span><span begin="03:43.789" end="03:44.124">谁</span><span begin="03:44.124" end="03:44.489">无</span><span begin="03:44.489" end="03:44.853">端</span>
+    </p>
+          <p begin="03:44.853" end="03:47.084">
+      <span begin="03:44.853" end="03:45.198">谁</span><span begin="03:45.198" end="03:45.578">古</span><span begin="03:45.578" end="03:45.955">板</span><span begin="03:45.955" end="03:45.955"> </span><span begin="03:45.955" end="03:46.296">谁</span><span begin="03:46.296" end="03:46.654">极</span><span begin="03:46.654" end="03:47.084">端</span>
+    </p>
+          <p begin="03:47.084" end="03:50.549">
+      <span begin="03:47.084" end="03:47.423">无</span><span begin="03:47.423" end="03:47.773">辜</span><span begin="03:47.773" end="03:48.126">不</span><span begin="03:48.126" end="03:48.477">知</span><span begin="03:48.477" end="03:48.829">所</span><span begin="03:48.829" end="03:49.301">以</span><span begin="03:49.301" end="03:50.549">然</span>
+    </p>
+          <p begin="03:50.549" end="03:51.686">
+      <span begin="03:50.549" end="03:51.262">不</span><span begin="03:51.262" end="03:51.686">管</span>
+    </p>
+          <p begin="03:51.686" end="03:53.581">
+      <span begin="03:51.686" end="03:51.874">纵</span><span begin="03:51.874" end="03:52.038">容</span><span begin="03:52.038" end="03:52.215">着</span><span begin="03:52.215" end="03:52.215"> </span><span begin="03:52.215" end="03:52.377">喜</span><span begin="03:52.377" end="03:52.564">欢</span><span begin="03:52.564" end="03:52.730">的</span><span begin="03:52.730" end="03:52.730"> </span><span begin="03:52.730" end="03:52.941">讨</span><span begin="03:52.941" end="03:53.247">厌</span><span begin="03:53.247" end="03:53.581">的</span>
+    </p>
+          <p begin="03:53.581" end="03:55.762">
+      <span begin="03:53.581" end="03:53.906">宠</span><span begin="03:53.906" end="03:54.272">溺</span><span begin="03:54.272" end="03:54.654">的</span><span begin="03:54.654" end="03:54.654"> </span><span begin="03:54.654" end="03:55.006">厌</span><span begin="03:55.006" end="03:55.358">倦</span><span begin="03:55.358" end="03:55.762">的</span>
+    </p>
+          <p begin="03:55.762" end="03:59.110">
+      <span begin="03:55.762" end="03:56.119">一</span><span begin="03:56.119" end="03:56.468">个</span><span begin="03:56.468" end="03:56.839">个</span><span begin="03:56.839" end="03:57.189">慢</span><span begin="03:57.189" end="03:57.556">慢</span><span begin="03:57.556" end="03:57.967">黯</span><span begin="03:57.967" end="03:58.693">淡</span>
+    </p>
+          <p begin="03:59.110" end="04:02.311">
+      <span begin="03:59.110" end="03:59.431">纵</span><span begin="03:59.431" end="03:59.770">容</span><span begin="03:59.770" end="04:00.140">着</span><span begin="04:00.140" end="04:00.140"> </span><span begin="04:00.140" end="04:00.469">任</span><span begin="04:00.469" end="04:00.813">性</span><span begin="04:00.813" end="04:01.172">的</span><span begin="04:01.172" end="04:01.172"> </span><span begin="04:01.172" end="04:01.520">随</span><span begin="04:01.520" end="04:01.909">意</span><span begin="04:01.909" end="04:02.311">的</span>
+    </p>
+          <p begin="04:02.311" end="04:04.462">
+      <span begin="04:02.311" end="04:02.661">放</span><span begin="04:02.661" end="04:03.006">肆</span><span begin="04:03.006" end="04:03.349">的</span><span begin="04:03.349" end="04:03.349"> </span><span begin="04:03.349" end="04:03.717">轻</span><span begin="04:03.717" end="04:04.063">易</span><span begin="04:04.063" end="04:04.462">的</span>
+    </p>
+          <p begin="04:04.462" end="04:07.780">
+      <span begin="04:04.462" end="04:04.813">将</span><span begin="04:04.813" end="04:05.174">所</span><span begin="04:05.174" end="04:05.533">有</span><span begin="04:05.533" end="04:05.903">欢</span><span begin="04:05.903" end="04:06.233">脱</span><span begin="04:06.233" end="04:06.574">倾</span><span begin="04:06.574" end="04:07.365">翻</span>
+    </p>
+          <p begin="04:07.780" end="04:10.997">
+      <span begin="04:07.780" end="04:08.111">不</span><span begin="04:08.111" end="04:08.450">应</span><span begin="04:08.450" end="04:08.813">该</span><span begin="04:08.813" end="04:08.813"> </span><span begin="04:08.813" end="04:09.177">太</span><span begin="04:09.177" end="04:09.533">心</span><span begin="04:09.533" end="04:09.877">软</span><span begin="04:09.877" end="04:09.877"> </span><span begin="04:09.877" end="04:10.236">不</span><span begin="04:10.236" end="04:10.597">大</span><span begin="04:10.597" end="04:10.997">胆</span>
+    </p>
+          <p begin="04:10.997" end="04:13.204">
+      <span begin="04:10.997" end="04:11.356">太</span><span begin="04:11.356" end="04:11.709">死</span><span begin="04:11.709" end="04:12.052">板</span><span begin="04:12.052" end="04:12.052"> </span><span begin="04:12.052" end="04:12.436">不</span><span begin="04:12.436" end="04:12.806">果</span><span begin="04:12.806" end="04:13.204">断</span>
+    </p>
+          <p begin="04:13.204" end="04:16.538">
+      <span begin="04:13.204" end="04:13.567">玩</span><span begin="04:13.567" end="04:13.902">弄</span><span begin="04:13.902" end="04:14.250">着</span><span begin="04:14.250" end="04:14.638">肆</span><span begin="04:14.638" end="04:14.996">无</span><span begin="04:14.996" end="04:15.421">忌</span><span begin="04:15.421" end="04:16.105">惮</span>
+    </p>
+          <p begin="04:16.538" end="04:19.727">
+      <span begin="04:16.538" end="04:16.845">不</span><span begin="04:16.845" end="04:17.173">应</span><span begin="04:17.173" end="04:17.528">该</span><span begin="04:17.528" end="04:17.528"> </span><span begin="04:17.528" end="04:17.869">舍</span><span begin="04:17.869" end="04:18.280">弃</span><span begin="04:18.280" end="04:18.639">了</span><span begin="04:18.639" end="04:18.639"> </span><span begin="04:18.639" end="04:18.973">死</span><span begin="04:18.973" end="04:19.341">心</span><span begin="04:19.341" end="04:19.727">了</span>
+    </p>
+          <p begin="04:19.727" end="04:21.926">
+      <span begin="04:19.727" end="04:20.079">放</span><span begin="04:20.079" end="04:20.438">手</span><span begin="04:20.438" end="04:20.826">了</span><span begin="04:20.826" end="04:20.826"> </span><span begin="04:20.826" end="04:21.173">断</span><span begin="04:21.173" end="04:21.547">念</span><span begin="04:21.547" end="04:21.926">了</span>
+    </p>
+          <p begin="04:21.926" end="04:25.052">
+      <span begin="04:21.926" end="04:22.308">无</span><span begin="04:22.308" end="04:22.661">可</span><span begin="04:22.661" end="04:23.014">奈</span><span begin="04:23.014" end="04:23.373">何</span><span begin="04:23.373" end="04:23.726">不</span><span begin="04:23.726" end="04:24.103">耐</span><span begin="04:24.103" end="04:25.052">烦</span>
+    </p>
+    </div>
+  </body>
+</tt>

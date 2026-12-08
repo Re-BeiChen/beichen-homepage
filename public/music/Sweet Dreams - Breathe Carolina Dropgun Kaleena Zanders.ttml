@@ -1,0 +1,153 @@
+<?xml version="1.0" encoding="utf-8"?>
+<tt xmlns="http://www.w3.org/ns/ttml" xmlns:ttm="http://www.w3.org/ns/ttml#metadata" xmlns:itunes="http://music.apple.com/lyric-ttml-internal" xmlns:tts="http://www.w3.org/ns/ttml#styling" xmlns:amll="http://www.example.com/ns/amll">
+  <body>
+    <div>
+          <p begin="00:00.000" end="00:01.460">
+      <span begin="00:00.000" end="00:00.060">Sweet</span><span begin="00:00.060" end="00:00.120"> </span><span begin="00:00.120" end="00:00.180">Dreams</span><span begin="00:00.180" end="00:00.240"> </span><span begin="00:00.240" end="00:00.300">(</span><span begin="00:00.300" end="00:00.360">feat</span><span begin="00:00.360" end="00:00.420">.</span><span begin="00:00.420" end="00:00.480"> </span><span begin="00:00.480" end="00:00.540">Kaleena</span><span begin="00:00.540" end="00:00.600"> </span><span begin="00:00.600" end="00:00.660">Zanders</span><span begin="00:00.660" end="00:00.720">)</span><span begin="00:00.720" end="00:00.780"> </span><span begin="00:00.780" end="00:00.840">-</span><span begin="00:00.840" end="00:00.900"> </span><span begin="00:00.900" end="00:00.960">Breathe</span><span begin="00:00.960" end="00:01.020"> </span><span begin="00:01.020" end="00:01.080">Carolina</span><span begin="00:01.080" end="00:01.140">/</span><span begin="00:01.140" end="00:01.200">Dropgun</span><span begin="00:01.200" end="00:01.260">/</span><span begin="00:01.260" end="00:01.320">Kaleena</span><span begin="00:01.320" end="00:01.380"> </span><span begin="00:01.380" end="00:01.440">Zanders</span>
+    </p>
+          <p begin="00:01.466" end="00:04.613">
+      <span begin="00:01.466" end="00:01.922">Sweet </span><span begin="00:01.922" end="00:02.358">dreams </span><span begin="00:02.358" end="00:02.662">of </span><span begin="00:02.662" end="00:03.143">rhythm </span><span begin="00:03.143" end="00:03.465">and </span><span begin="00:03.465" end="00:04.613">dancing</span>
+      <span ttm:role="x-translation">做个美梦 在梦中踩着节奏翩翩起舞</span>
+    </p>
+          <p begin="00:05.154" end="00:08.770">
+      <span begin="00:05.154" end="00:05.582">Sweet </span><span begin="00:05.582" end="00:06.038">dreams </span><span begin="00:06.038" end="00:06.330">of </span><span begin="00:06.330" end="00:07.325">passion </span><span begin="00:07.325" end="00:08.055">through </span><span begin="00:08.055" end="00:08.233">the </span><span begin="00:08.233" end="00:08.770">night</span>
+      <span ttm:role="x-translation">做个美梦 在夜晚随心释放享受激情</span>
+    </p>
+          <p begin="00:08.909" end="00:12.207">
+      <span begin="00:08.909" end="00:09.335">Sweet </span><span begin="00:09.335" end="00:09.826">dreams </span><span begin="00:09.826" end="00:10.085">are </span><span begin="00:10.085" end="00:11.117">taking </span><span begin="00:11.117" end="00:12.207">over</span>
+      <span ttm:role="x-translation">这美梦占据我的心</span>
+    </p>
+          <p begin="00:12.637" end="00:14.637">
+      <span begin="00:12.637" end="00:13.103">Sweet </span><span begin="00:13.103" end="00:13.526">dreams </span><span begin="00:13.526" end="00:13.918">of </span><span begin="00:13.918" end="00:14.637">dancing</span>
+      <span ttm:role="x-translation">做个美梦 在梦中舞动整个夜晚</span>
+    </p>
+          <p begin="00:15.260" end="00:15.983">
+      <span begin="00:15.260" end="00:15.451">Through </span><span begin="00:15.451" end="00:15.770">the </span><span begin="00:15.770" end="00:15.983">night</span>
+      <span ttm:role="x-translation">彻夜狂欢</span>
+    </p>
+          <p begin="00:15.986" end="00:19.765">
+      <span begin="00:15.986" end="00:16.619">Ola </span><span begin="00:16.619" end="00:17.286">ola </span><span begin="00:17.286" end="00:18.216">eh </span><span begin="00:18.216" end="00:18.374">through </span><span begin="00:18.374" end="00:18.556">the </span><span begin="00:18.556" end="00:19.765">night</span>
+      <span ttm:role="x-translation">彻夜狂欢</span>
+    </p>
+          <p begin="00:19.771" end="00:23.474">
+      <span begin="00:19.771" end="00:20.386">Ola </span><span begin="00:20.386" end="00:21.187">ola </span><span begin="00:21.187" end="00:21.891">eh </span><span begin="00:21.891" end="00:22.068">through </span><span begin="00:22.068" end="00:22.309">the </span><span begin="00:22.309" end="00:22.997">night </span><span begin="00:22.997" end="00:23.474">yeah</span>
+      <span ttm:role="x-translation">彻夜狂欢</span>
+    </p>
+          <p begin="00:23.481" end="00:27.217">
+      <span begin="00:23.481" end="00:24.185">Ola </span><span begin="00:24.185" end="00:24.820">ola </span><span begin="00:24.820" end="00:25.098">eh </span><span begin="00:25.098" end="00:25.430">hey </span><span begin="00:25.430" end="00:27.217">yeah</span>
+    </p>
+          <p begin="00:27.375" end="00:29.040">
+      <span begin="00:27.375" end="00:27.892">Ola </span><span begin="00:27.892" end="00:28.735">ola </span><span begin="00:28.735" end="00:29.040">eh</span>
+    </p>
+          <p begin="00:29.259" end="00:31.128">
+      <span begin="00:29.259" end="00:30.376">Sweet </span><span begin="00:30.376" end="00:31.128">dreams</span>
+      <span ttm:role="x-translation">甜美的梦</span>
+    </p>
+          <p begin="00:31.332" end="00:32.889">
+      <span begin="00:31.332" end="00:31.679">Oh </span><span begin="00:31.679" end="00:32.444">right </span><span begin="00:32.444" end="00:32.889">ay</span>
+      <span ttm:role="x-translation">没错</span>
+    </p>
+          <p begin="00:33.481" end="00:35.379">
+      <span begin="00:33.481" end="00:33.690">Now </span><span begin="00:33.690" end="00:34.014">everything </span><span begin="00:34.014" end="00:34.239">will </span><span begin="00:34.239" end="00:34.408">be </span><span begin="00:34.408" end="00:35.379">alright</span>
+      <span ttm:role="x-translation">一切都会好起来的</span>
+    </p>
+          <p begin="00:35.485" end="00:37.615">
+      <span begin="00:35.485" end="00:35.923">Everything </span><span begin="00:35.923" end="00:36.060">will </span><span begin="00:36.060" end="00:36.238">be </span><span begin="00:36.238" end="00:37.615">alright</span>
+      <span ttm:role="x-translation">一切都会好起来的</span>
+    </p>
+          <p begin="00:38.091" end="00:39.500">
+      <span begin="00:38.091" end="00:38.339">You </span><span begin="00:38.339" end="00:38.704">home </span><span begin="00:38.704" end="00:39.500">tonight</span>
+      <span ttm:role="x-translation">今晚你在家吗</span>
+    </p>
+          <p begin="00:39.938" end="00:41.415">
+      <span begin="00:39.938" end="00:40.840">Babe </span><span begin="00:40.840" end="00:41.415">babe</span>
+      <span ttm:role="x-translation">宝贝</span>
+    </p>
+          <p begin="00:41.780" end="00:44.057">
+      <span begin="00:41.780" end="00:42.650">Oh </span><span begin="00:42.650" end="00:44.057">yeah</span>
+    </p>
+          <p begin="00:44.059" end="00:46.127">
+      <span begin="00:44.059" end="00:44.778">Dancing </span><span begin="00:44.778" end="00:45.357">through </span><span begin="00:45.357" end="00:45.555">the </span><span begin="00:45.555" end="00:46.127">night</span>
+      <span ttm:role="x-translation">舞动整个夜晚</span>
+    </p>
+          <p begin="00:59.098" end="01:01.097">
+      <span begin="00:59.098" end="00:59.791">Dancing </span><span begin="00:59.791" end="01:00.372">through </span><span begin="01:00.372" end="01:00.690">the </span><span begin="01:00.690" end="01:01.097">night</span>
+      <span ttm:role="x-translation">舞动整个夜晚</span>
+    </p>
+          <p begin="01:14.162" end="01:16.003">
+      <span begin="01:14.162" end="01:14.821">Dancing </span><span begin="01:14.821" end="01:15.399">through </span><span begin="01:15.399" end="01:15.673">the </span><span begin="01:15.673" end="01:16.003">night</span>
+      <span ttm:role="x-translation">舞动整个夜晚</span>
+    </p>
+          <p begin="01:20.161" end="01:22.377">
+      <span begin="01:20.161" end="01:20.294">I </span><span begin="01:20.294" end="01:20.600">wanna </span><span begin="01:20.600" end="01:20.836">get </span><span begin="01:20.836" end="01:21.410">into </span><span begin="01:21.410" end="01:22.377">motion</span>
+      <span ttm:role="x-translation">我想舞动起来</span>
+    </p>
+          <p begin="01:22.382" end="01:24.425">
+      <span begin="01:22.382" end="01:22.517">A </span><span begin="01:22.517" end="01:23.079">better </span><span begin="01:23.079" end="01:24.425">devotion</span>
+      <span ttm:role="x-translation">全身心投入</span>
+    </p>
+          <p begin="01:24.793" end="01:27.472">
+      <span begin="01:24.793" end="01:24.954">So </span><span begin="01:24.954" end="01:25.111">I </span><span begin="01:25.111" end="01:25.318">can </span><span begin="01:25.318" end="01:25.760">make </span><span begin="01:25.760" end="01:26.140">it </span><span begin="01:26.140" end="01:26.777">through </span><span begin="01:26.777" end="01:26.946">the </span><span begin="01:26.946" end="01:27.472">night</span>
+      <span ttm:role="x-translation">这样我就能熬过黑夜</span>
+    </p>
+          <p begin="01:27.656" end="01:29.843">
+      <span begin="01:27.656" end="01:27.840">So </span><span begin="01:27.840" end="01:28.105">the </span><span begin="01:28.105" end="01:28.534">music </span><span begin="01:28.534" end="01:28.794">is </span><span begin="01:28.794" end="01:29.843">playin&apos;</span>
+      <span ttm:role="x-translation">音乐响起</span>
+    </p>
+          <p begin="01:29.848" end="01:31.706">
+      <span begin="01:29.848" end="01:30.038">You </span><span begin="01:30.038" end="01:30.250">know </span><span begin="01:30.250" end="01:30.519">what </span><span begin="01:30.519" end="01:30.693">I&apos;m </span><span begin="01:30.693" end="01:31.706">sayin&apos;</span>
+      <span ttm:role="x-translation">你懂我的意思</span>
+    </p>
+          <p begin="01:32.208" end="01:34.876">
+      <span begin="01:32.208" end="01:32.339">Now </span><span begin="01:32.339" end="01:33.308">everything </span><span begin="01:33.308" end="01:33.803">will </span><span begin="01:33.803" end="01:34.259">be </span><span begin="01:34.259" end="01:34.876">alright</span>
+      <span ttm:role="x-translation">一切都会好起来的</span>
+    </p>
+          <p begin="01:35.137" end="01:38.450">
+      <span begin="01:35.137" end="01:35.572">Sweet </span><span begin="01:35.572" end="01:36.105">dreams </span><span begin="01:36.105" end="01:36.383">of </span><span begin="01:36.383" end="01:37.192">rhythm </span><span begin="01:37.192" end="01:37.358">and </span><span begin="01:37.358" end="01:38.450">dancing</span>
+      <span ttm:role="x-translation">做个美梦 在梦中踩着节奏翩翩起舞</span>
+    </p>
+          <p begin="01:38.905" end="01:42.422">
+      <span begin="01:38.905" end="01:39.314">Sweet </span><span begin="01:39.314" end="01:39.808">dreams </span><span begin="01:39.808" end="01:40.064">of </span><span begin="01:40.064" end="01:41.046">passion </span><span begin="01:41.046" end="01:41.616">through </span><span begin="01:41.616" end="01:41.945">the </span><span begin="01:41.945" end="01:42.422">night</span>
+      <span ttm:role="x-translation">做个美梦 在夜晚随心释放享受激情</span>
+    </p>
+          <p begin="01:42.599" end="01:45.895">
+      <span begin="01:42.599" end="01:43.096">Sweet </span><span begin="01:43.096" end="01:43.638">dreams </span><span begin="01:43.638" end="01:43.889">are </span><span begin="01:43.889" end="01:44.875">taking </span><span begin="01:44.875" end="01:45.895">over</span>
+      <span ttm:role="x-translation">这美梦占据我的心</span>
+    </p>
+          <p begin="01:46.371" end="01:48.517">
+      <span begin="01:46.371" end="01:46.835">Sweet </span><span begin="01:46.835" end="01:47.314">dreams </span><span begin="01:47.314" end="01:47.574">of </span><span begin="01:47.574" end="01:48.517">dancing</span>
+      <span ttm:role="x-translation">做个美梦 在梦中舞动整个夜晚</span>
+    </p>
+          <p begin="01:48.816" end="01:49.997">
+      <span begin="01:48.816" end="01:49.380">Through </span><span begin="01:49.380" end="01:49.534">the </span><span begin="01:49.534" end="01:49.997">night</span>
+      <span ttm:role="x-translation">彻夜狂欢</span>
+    </p>
+          <p begin="01:50.000" end="01:53.647">
+      <span begin="01:50.000" end="01:50.430">Ola </span><span begin="01:50.430" end="01:51.160">ola </span><span begin="01:51.160" end="01:51.851">eh </span><span begin="01:51.851" end="01:52.017">through </span><span begin="01:52.017" end="01:52.278">the </span><span begin="01:52.278" end="01:53.647">night</span>
+      <span ttm:role="x-translation">彻夜狂欢</span>
+    </p>
+          <p begin="01:53.653" end="01:57.211">
+      <span begin="01:53.653" end="01:54.225">Ola </span><span begin="01:54.225" end="01:55.026">ola </span><span begin="01:55.026" end="01:55.707">eh </span><span begin="01:55.707" end="01:55.851">through </span><span begin="01:55.851" end="01:56.009">the </span><span begin="01:56.009" end="01:56.649">night </span><span begin="01:56.649" end="01:57.211">yeah</span>
+      <span ttm:role="x-translation">彻夜狂欢</span>
+    </p>
+          <p begin="01:57.218" end="02:01.121">
+      <span begin="01:57.218" end="01:57.923">Ola </span><span begin="01:57.923" end="01:58.615">ola </span><span begin="01:58.615" end="01:58.907">eh </span><span begin="01:58.907" end="01:59.101">hey </span><span begin="01:59.101" end="02:01.121">yeah</span>
+    </p>
+          <p begin="02:01.126" end="02:02.622">
+      <span begin="02:01.126" end="02:01.722">Ola </span><span begin="02:01.722" end="02:02.258">ola </span><span begin="02:02.258" end="02:02.622">eh</span>
+    </p>
+          <p begin="02:02.625" end="02:04.782">
+      <span begin="02:02.625" end="02:03.548">Dancing </span><span begin="02:03.548" end="02:04.180">through </span><span begin="02:04.180" end="02:04.424">the </span><span begin="02:04.424" end="02:04.782">night</span>
+      <span ttm:role="x-translation">舞动整个夜晚</span>
+    </p>
+          <p begin="02:17.819" end="02:19.850">
+      <span begin="02:17.819" end="02:18.576">Dancing </span><span begin="02:18.576" end="02:19.337">through </span><span begin="02:19.337" end="02:19.506">the </span><span begin="02:19.506" end="02:19.850">night</span>
+      <span ttm:role="x-translation">舞动整个夜晚</span>
+    </p>
+          <p begin="02:32.818" end="02:34.509">
+      <span begin="02:32.818" end="02:33.574">Dancing </span><span begin="02:33.574" end="02:34.091">through </span><span begin="02:34.091" end="02:34.255">the </span><span begin="02:34.255" end="02:34.509">night</span>
+      <span ttm:role="x-translation">舞动整个夜晚</span>
+    </p>
+    </div>
+  </body>
+</tt>
