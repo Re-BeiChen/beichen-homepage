@@ -10,7 +10,7 @@ const makeTrack = (id: string, filename: string, title: string, artist: string):
   id,
   title,
   artist,
-  audio: `/music/${encodeURIComponent(filename)}.flac`,
+  audio: `/music/${encodeURIComponent(filename)}.mp3`,
   lyric: `/music/${encodeURIComponent(filename)}.ttml`
 })
 
