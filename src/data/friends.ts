@@ -20,5 +20,6 @@ export const friendLinks: FriendLink[] = [
   { name: 'Binbim-Dev', avatar: 'https://q1.qlogo.cn/g?b=qq&nk=1721822150&s=640', description: 'AI 全栈开发工程师 & 提示词工程师', url: 'https://hi.binbim.top' },
   { name: "Murasame's Blog", avatar: 'https://blog.shirayukinoa.top/_astro/Murasame.0zIy958b_ZajvDy.webp', description: '我已经下了决心，要与深爱的少女一起在这片土地生活下去。我对此无比自豪。', url: 'https://blog.shirayukinoa.top/' },
   { name: "lanying's blog", avatar: 'https://blog.yufurry.cn/images/favicon.png', description: 'Awoo~', url: 'https://blog.yufurry.cn/' },
-  { name: "advan10's Home", avatar: 'https://gravatar.com/avatar/3d34dc7afd39c991fc3404f149c95544e8081175bf61747af1017a40e9929c93?s=512', description: 'Be a Fish.', url: 'https://advan10.com' }
+  { name: "advan10's Home", avatar: 'https://gravatar.com/avatar/3d34dc7afd39c991fc3404f149c95544e8081175bf61747af1017a40e9929c93?s=512', description: 'Be a Fish.', url: 'https://advan10.com' },
+  { name: '杨焱の个人页', avatar: 'https://yangyanot.top/images/Avatar.jpg', description: '一只小猫的个人介绍页', url: 'https://yangyanot.top/' }
 ]
